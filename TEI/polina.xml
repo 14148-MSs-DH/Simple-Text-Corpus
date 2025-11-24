@@ -1,0 +1,31 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>A digital transcription of inscription on the Aknaou (Agnaou) gate in Marrakesh</title>
+                <respStmt>
+                    <resp>editor</resp>
+                    <name>Polina Shablovskaia</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Published in the framework of "Manuscripts and Digital Humanities" course.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Transcribed from Agnaou gate in Marrakesh (Bab Agnaou).</p>
+                </sourceDesc>
+            </fileDesc>
+        </teiHeader>
+
+        <text>
+            <body xml:lang="grc">
+                <head>
+                    <hi rend="red">باب اكناو</hi>
+                </head>
+                <div type="section" n="1">
+                    <head>عبد المؤمن</head>
+                    <p>"أعوذ بالله العظيم من الشيطان الرجيم، بسم الله الرحمن الرحيم، صلى الله على محمد، ٱدخلواها بسلام آمنين، ونزعنا ما في صدورهم من غِلٍّ إخوانا على سُرُرٍ متقابلين، لا يمسهم فيها نصب وما هم منها بمخرجين"</p>
+                </div>
+            </body>
+        </text>
+    </TEI>
